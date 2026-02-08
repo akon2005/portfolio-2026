@@ -98,7 +98,21 @@ body {
   background-color: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), system-ui, sans-serif;
-  @apply antialiased selection:bg-primary/30 selection:text-primary-foreground;
+  @apply antialiased selection:bg-primary/30 selection:text-primary-foreground relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/noise.svg');
+  opacity: 0.4;
+  pointer-events: none;
+  z-index: 50;
+  mix-blend-mode: overlay;
 }
 
 /* Custom Utilities */

@@ -1,0 +1,51 @@
+<svg width="1440" height="1024" viewBox="0 0 1440 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="constellationGradient" x1="50%" y1="100%" x2="50%" y2="0%">
+<stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.2"/>
+<stop offset="50%" stop-color="#3B82F6" stop-opacity="0.1"/>
+<stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+</linearGradient>
+<filter id="glow-strong" x="-50%" y="-50%" width="200%" height="200%">
+<feGaussianBlur stdDeviation="4" result="blur"/>
+<feComposite in="SourceGraphic" in2="blur" operator="over"/>
+</filter>
+</defs>
+<g stroke="url(#constellationGradient)" stroke-width="1" stroke-linecap="round" fill="none">
+<!-- Main Trunk & Branches (Stylized Constellation) -->
+<!-- Central Root -->
+<path d="M720 1024 L720 900 L600 750 L650 600 L500 450" opacity="0.6"/>
+<path d="M720 900 L840 750 L790 600 L940 450" opacity="0.6"/>
+<!-- Secondary Branches -->
+<path d="M600 750 L450 700 L350 550" opacity="0.4"/>
+<path d="M840 750 L990 700 L1090 550" opacity="0.4"/>
+<!-- Upper Canopy Connections -->
+<path d="M500 450 L400 300 L550 200" opacity="0.3"/>
+<path d="M940 450 L1040 300 L890 200" opacity="0.3"/>
+<path d="M650 600 L720 450 L720 300" opacity="0.4"/>
+<!-- Interconnections (The "Web") -->
+<path d="M500 450 L650 600" opacity="0.2" stroke-dasharray="4 4"/>
+<path d="M940 450 L790 600" opacity="0.2" stroke-dasharray="4 4"/>
+<path d="M350 550 L500 450" opacity="0.2" stroke-dasharray="4 4"/>
+<path d="M1090 550 L940 450" opacity="0.2" stroke-dasharray="4 4"/>
+</g>
+<!-- Nodes (Stars) -->
+<g fill="#A78BFA" filter="url(#glow-strong)">
+<circle cx="720" cy="900" r="3" opacity="0.8"/>
+<circle cx="600" cy="750" r="2.5" opacity="0.7"/>
+<circle cx="840" cy="750" r="2.5" opacity="0.7"/>
+<circle cx="650" cy="600" r="2" opacity="0.6"/>
+<circle cx="790" cy="600" r="2" opacity="0.6"/>
+<circle cx="500" cy="450" r="3" opacity="0.8"/>
+<circle cx="940" cy="450" r="3" opacity="0.8"/>
+<circle cx="450" cy="700" r="2" opacity="0.5"/>
+<circle cx="990" cy="700" r="2" opacity="0.5"/>
+<circle cx="350" cy="550" r="2" opacity="0.6"/>
+<circle cx="1090" cy="550" r="2" opacity="0.6"/>
+<circle cx="400" cy="300" r="2" opacity="0.4"/>
+<circle cx="1040" cy="300" r="2" opacity="0.4"/>
+<circle cx="550" cy="200" r="1.5" opacity="0.3"/>
+<circle cx="890" cy="200" r="1.5" opacity="0.3"/>
+<circle cx="720" cy="450" r="2" opacity="0.5"/>
+<circle cx="720" cy="300" r="1.5" opacity="0.4"/>
+</g>
+</svg>

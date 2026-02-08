@@ -20,7 +20,27 @@ interface EducationItem {
 export function Education() {
     return (
         <section id="education" className="py-20 relative overflow-hidden">
-            <div className="container px-4 md:px-6 max-w-5xl mx-auto">
+            {/* Background Image */}
+            <motion.div
+                className="absolute inset-0 z-0 opacity-60"
+                animate={{
+                    scale: [1, 1.05, 1],
+                    opacity: [0.6, 0.7, 0.6]
+                }}
+                transition={{
+                    duration: 10,
+                    repeat: Infinity,
+                    ease: "easeInOut"
+                }}
+            >
+                <img
+                    src="/education-bg.svg"
+                    alt=""
+                    className="w-full h-full object-cover"
+                />
+            </motion.div>
+
+            <div className="container px-4 md:px-6 max-w-5xl mx-auto relative z-10">
                 <h2 className="text-3xl font-bold tracking-tight text-center mb-16">
                     <span className="bg-clip-text text-transparent bg-gradient-to-r from-primary to-purple-400">
                         Education Roadmap

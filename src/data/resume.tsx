@@ -129,4 +129,4 @@ export const RESUME_DATA = {
       icon: Plane,
     },
   ],
-} as const;
+};
